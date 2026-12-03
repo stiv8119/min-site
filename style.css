@@ -1,0 +1,10 @@
+
+body {
+    background-color: lightyellow;
+}
+
+.extern {
+    background-color: lightgreen;
+    color: black;
+    padding: 10px;
+}
